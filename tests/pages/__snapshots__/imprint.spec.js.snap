@@ -74,7 +74,7 @@ exports[`<Imprint/> > should render 1`] = `
                 <span
                   class="whitespace-nowrap"
                 >
-                  Blog
+                  Articles & Blog
                 </span>
               </a>
             </li>

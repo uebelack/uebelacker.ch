@@ -35,7 +35,7 @@ export default function ContactForm() {
     try {
       await axios.post('/api/contact', { ...values, captcha });
       setState('submitted');
-    } catch (error) {
+    } catch {
       setState('error');
     }
   };

@@ -105,7 +105,7 @@ exports[`<App/> > should render 1`] = `
                 <span
                   class="whitespace-nowrap"
                 >
-                  Blog
+                  Articles & Blog
                 </span>
               </a>
             </li>
@@ -717,7 +717,7 @@ exports[`<App/> > should render 1`] = `
             <h2
               class="heading__title"
             >
-              Blog
+              Articles & Blog
             </h2>
             <div
               aria-hidden="true"
@@ -731,6 +731,69 @@ exports[`<App/> > should render 1`] = `
           <li
             class="reveal"
             style="--reveal-delay: 0ms;"
+          >
+            <a
+              class="card card--blog"
+              href="https://entwickler.de/machine-learning/java-llm-agenten-rag-001"
+              title="LLMs, KI-Agenten und RAG"
+            >
+              <span
+                aria-hidden="true"
+                class="card__sheen"
+              />
+              <span
+                aria-hidden="true"
+                class="card__corner card__corner--tl"
+              />
+              <span
+                aria-hidden="true"
+                class="card__corner card__corner--br"
+              />
+              <div
+                class="card__media relative"
+              >
+                <img
+                  alt="LLMs, KI-Agenten und RAG"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, 224px"
+                  src="/_next/image?url=https%3A%2F%2Fs3.eu-west-1.amazonaws.com%2Fredsys-prod%2Farticles%2Fda7eca109b524d55b08693b3%2Fimages%2FteaserImage_xx_Brand_Teaser_JavaMagazin_shutterstock_Excellent-backgrounds_1558424803586.jpg&w=1024&q=75"
+                  srcset="/_next/image?url=https%3A%2F%2Fs3.eu-west-1.amazonaws.com%2Fredsys-prod%2Farticles%2Fda7eca109b524d55b08693b3%2Fimages%2FteaserImage_xx_Brand_Teaser_JavaMagazin_shutterstock_Excellent-backgrounds_1558424803586.jpg&w=480&q=75 480w, /_next/image?url=https%3A%2F%2Fs3.eu-west-1.amazonaws.com%2Fredsys-prod%2Farticles%2Fda7eca109b524d55b08693b3%2Fimages%2FteaserImage_xx_Brand_Teaser_JavaMagazin_shutterstock_Excellent-backgrounds_1558424803586.jpg&w=768&q=75 768w, /_next/image?url=https%3A%2F%2Fs3.eu-west-1.amazonaws.com%2Fredsys-prod%2Farticles%2Fda7eca109b524d55b08693b3%2Fimages%2FteaserImage_xx_Brand_Teaser_JavaMagazin_shutterstock_Excellent-backgrounds_1558424803586.jpg&w=976&q=75 976w, /_next/image?url=https%3A%2F%2Fs3.eu-west-1.amazonaws.com%2Fredsys-prod%2Farticles%2Fda7eca109b524d55b08693b3%2Fimages%2FteaserImage_xx_Brand_Teaser_JavaMagazin_shutterstock_Excellent-backgrounds_1558424803586.jpg&w=1024&q=75 1024w"
+                  style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: cover; color: transparent;"
+                />
+              </div>
+              <div
+                class="card__text"
+              >
+                <div
+                  class="card__meta"
+                >
+                  Article
+                   · 
+                  Java Magazin 1.2027
+                </div>
+                <div
+                  class="card__title text-lg mt-2"
+                >
+                  LLMs, KI-Agenten und RAG
+                </div>
+                <p
+                  class="card__body mt-3 text-sm"
+                >
+                  Seit ChatGPT erschienen ist, hat sich der Entwicklerberuf stark verändert: Inzwischen schreiben Claude Code, GitHub Copilot oder Codex Quellcode, erklären Stacktraces und ergänzen Tests. KI sinnvoll in die eigenen Anwendungen zu integrieren, ist jedoch ein anderes Thema. Spätestens wenn im Unternehmen die Frage aufkommt, ob sich ein Prozess „nicht mit KI“ automatisieren lässt, sollten Entwickler:innen wissen, was möglich ist und was nicht. Dieser Artikel zeigt an drei Praxisbeispielen, wie sich LLMs, KI-Agenten und RAG mit LangChain4j einsetzen lassen.
+                </p>
+                <span
+                  class="card__more mt-4"
+                >
+                  Read more
+                </span>
+              </div>
+            </a>
+          </li>
+          <li
+            class="reveal"
+            style="--reveal-delay: 70ms;"
           >
             <a
               class="card card--blog"
@@ -769,7 +832,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  nag informatik
                 </div>
                 <div
                   class="card__title text-lg mt-2"
@@ -791,7 +856,7 @@ exports[`<App/> > should render 1`] = `
           </li>
           <li
             class="reveal"
-            style="--reveal-delay: 70ms;"
+            style="--reveal-delay: 140ms;"
           >
             <a
               class="card card--blog"
@@ -830,7 +895,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  Medium
                 </div>
                 <div
                   class="card__title text-lg mt-2"
@@ -852,7 +919,7 @@ exports[`<App/> > should render 1`] = `
           </li>
           <li
             class="reveal"
-            style="--reveal-delay: 140ms;"
+            style="--reveal-delay: 210ms;"
           >
             <a
               class="card card--blog"
@@ -891,7 +958,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  Medium
                 </div>
                 <div
                   class="card__title text-lg mt-2"
@@ -913,7 +982,7 @@ exports[`<App/> > should render 1`] = `
           </li>
           <li
             class="reveal"
-            style="--reveal-delay: 210ms;"
+            style="--reveal-delay: 280ms;"
           >
             <a
               class="card card--blog"
@@ -952,7 +1021,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  Better Programming
                 </div>
                 <div
                   class="card__title text-lg mt-2"
@@ -974,7 +1045,7 @@ exports[`<App/> > should render 1`] = `
           </li>
           <li
             class="reveal"
-            style="--reveal-delay: 280ms;"
+            style="--reveal-delay: 350ms;"
           >
             <a
               class="card card--blog"
@@ -1013,7 +1084,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  Better Programming
                 </div>
                 <div
                   class="card__title text-lg mt-2"
@@ -1035,7 +1108,7 @@ exports[`<App/> > should render 1`] = `
           </li>
           <li
             class="reveal"
-            style="--reveal-delay: 350ms;"
+            style="--reveal-delay: 420ms;"
           >
             <a
               class="card card--blog"
@@ -1074,7 +1147,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  Better Programming
                 </div>
                 <div
                   class="card__title text-lg mt-2"
@@ -1096,7 +1171,7 @@ exports[`<App/> > should render 1`] = `
           </li>
           <li
             class="reveal"
-            style="--reveal-delay: 420ms;"
+            style="--reveal-delay: 490ms;"
           >
             <a
               class="card card--blog"
@@ -1135,7 +1210,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  Better Programming
                 </div>
                 <div
                   class="card__title text-lg mt-2"
@@ -1157,7 +1234,7 @@ exports[`<App/> > should render 1`] = `
           </li>
           <li
             class="reveal"
-            style="--reveal-delay: 490ms;"
+            style="--reveal-delay: 560ms;"
           >
             <a
               class="card card--blog"
@@ -1196,7 +1273,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  Better Programming
                 </div>
                 <div
                   class="card__title text-lg mt-2"
@@ -1218,7 +1297,7 @@ exports[`<App/> > should render 1`] = `
           </li>
           <li
             class="reveal"
-            style="--reveal-delay: 560ms;"
+            style="--reveal-delay: 630ms;"
           >
             <a
               class="card card--blog"
@@ -1257,7 +1336,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  Medium
                 </div>
                 <div
                   class="card__title text-lg mt-2"
@@ -1279,7 +1360,7 @@ exports[`<App/> > should render 1`] = `
           </li>
           <li
             class="reveal"
-            style="--reveal-delay: 630ms;"
+            style="--reveal-delay: 700ms;"
           >
             <a
               class="card card--blog"
@@ -1318,7 +1399,9 @@ exports[`<App/> > should render 1`] = `
                 <div
                   class="card__meta"
                 >
-                  Blog
+                  Blog post
+                   · 
+                  Medium
                 </div>
                 <div
                   class="card__title text-lg mt-2"

@@ -158,7 +158,7 @@ export default function TerminalShell({ open, onClose, quotes }) {
           privacy: true,
         });
         print(mailSent(formatMessage({ id: 'contact.success' })));
-      } catch (error) {
+      } catch {
         print(mailFailed(formatMessage({ id: 'contact.error' })));
       } finally {
         setFlow(null);

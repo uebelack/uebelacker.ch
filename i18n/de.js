@@ -25,8 +25,12 @@ export default {
     input: 'Shell-Eingabe',
   },
   blog: {
-    title: 'Blog',
+    title: 'Artikel & Blog',
     read_more: 'Weiterlesen',
+    type: {
+      article: 'Artikel',
+      blog: 'Blogbeitrag',
+    },
   },
   apps: {
     title: 'Apps',

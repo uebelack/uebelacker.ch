@@ -8,7 +8,14 @@ import { advanceMail, buildFilesystem, complete, displayPath, execute } from '..
 */
 
 const blogItems = [
-  { guid: '1', title: 'Hello World', link: 'https://example.com/hello', teaser: 'A teaser.' },
+  {
+    guid: '1',
+    title: 'Hello World',
+    link: 'https://example.com/hello',
+    teaser: 'A teaser.',
+    type: 'article',
+    publication: 'Java Magazin',
+  },
   { guid: '2', title: 'Grüezi Welt', link: 'https://example.com/gruezi', teaser: 'Noch einer.' },
 ];
 
@@ -47,6 +54,10 @@ describe('filesystem', () => {
 
   it('reports a missing path rather than throwing', () => {
     expect(flat(execute('cat nope.md', ctx))).toContain('no such file or directory');
+  });
+
+  it('says where a post was published', () => {
+    expect(flat(execute('cat blog/01-hello-world.md', ctx))).toContain('Java Magazin');
   });
 
   it('refuses to cat a directory', () => {

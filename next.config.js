@@ -32,6 +32,13 @@ const nextConfig = withMDX({
         port: '',
         pathname: '**/*',
       },
+      // Article teaser images on entwickler.de (Java Magazin).
+      {
+        protocol: 'https',
+        hostname: 's3.eu-west-1.amazonaws.com',
+        port: '',
+        pathname: '/redsys-prod/**/*',
+      },
     ],
   },
   pageExtensions: ['js', 'mdx'],
